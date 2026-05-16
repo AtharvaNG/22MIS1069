@@ -1,6 +1,6 @@
 export interface Notification {
-  id: string
-  type: 'Event' | 'Result' | 'Placement'
-  message: string
-  timestamp: string
+  ID: string
+  Type: 'Event' | 'Result' | 'Placement'
+  Message: string
+  Timestamp: string
 }

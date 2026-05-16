@@ -21,6 +21,7 @@ export const fetchNotifications = async (
       params,
     }
   )
-
-  return response.data
+  console.log(response.data)
+  //alert(JSON.stringify(response.data))
+  return response.data.notifications
 }

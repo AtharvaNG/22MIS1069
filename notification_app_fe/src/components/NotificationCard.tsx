@@ -25,16 +25,16 @@ function NotificationCard({
     >
       <CardContent>
         <Typography variant="h6">
-          {notification.message}
+          {notification.Message}
         </Typography>
 
         <Chip
-          label={notification.type}
+          label={notification.Type}
           sx={{ marginTop: 1 }}
         />
 
         <Typography sx={{ marginTop: 1 }}>
-          {notification.timestamp}
+          {notification.Timestamp}
         </Typography>
       </CardContent>
     </Card>

@@ -38,12 +38,12 @@ function Home() {
     try {
       setLoading(true)
 
-      await Log(
-        'frontend',
-        'info',
-        'api',
-        'Fetching notifications'
-      )
+    //   await Log(
+    //     'frontend',
+    //     'info',
+    //     'api',
+    //     'Fetching notifications'
+    //   )
 
       const data =
         await fetchNotifications(
@@ -54,19 +54,19 @@ function Home() {
 
       setNotifications(data)
 
-      await Log(
-        'frontend',
-        'info',
-        'state',
-        'Notifications loaded successfully'
-      )
+    //   await Log(
+    //     'frontend',
+    //     'info',
+    //     'state',
+    //     'Notifications loaded successfully'
+    //   )
     } catch {
-      await Log(
-        'frontend',
-        'error',
-        'api',
-        'Failed to fetch notifications'
-      )
+    //   await Log(
+    //     'frontend',
+    //     'error',
+    //     'api',
+    //     'Failed to fetch notifications'
+    //   )
     } finally {
       setLoading(false)
     }
@@ -97,12 +97,12 @@ function Home() {
           {notifications.map(
             (notification) => (
               <div
-                key={notification.id}
+                key={notification.ID}
                 onClick={() =>
                   setReadNotifications(
                     (prev) => [
                       ...prev,
-                      notification.id,
+                      notification.ID,
                     ]
                   )
                 }
@@ -112,7 +112,7 @@ function Home() {
                     notification
                   }
                   read={readNotifications.includes(
-                    notification.id
+                    notification.ID
                   )}
                 />
               </div>
